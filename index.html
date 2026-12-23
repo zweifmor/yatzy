@@ -130,6 +130,7 @@ try{
     document.body.insertAdjacentHTML('beforeend','<p style="color:#b7410e;padding:12px">Fehler: '+e2.message+'</p>');
   }
 }
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
 </script>
 </body>
 </html>
